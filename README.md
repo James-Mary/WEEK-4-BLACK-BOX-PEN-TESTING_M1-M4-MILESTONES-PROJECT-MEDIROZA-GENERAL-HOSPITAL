@@ -1,2 +1,2 @@
-# WEEK-4-BLACK-BOX-PEN-TESTING_M1-M4-MILESTONES-PROJECT-MEDIROZA-GENERAL-HOSPITAL
+# WEEK-4-BLACK-BOX-PEN-TESTING_NETWORKWALKS_M1-M4-MILESTONES-PROJECT-MEDIROZA-GENERAL-HOSPITAL
 M1_Initial Access Attack the website and retrieve 3 confidential patient PDF lab reports. M2 Data Extraction Crack the encryption on all 3 retrieved files. M3 Attack (cracking) Find staff salaries and shareholder details of the hospital. M4 Pentest Report Write a professional penetration testing report for the client.
