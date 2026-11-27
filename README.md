@@ -110,7 +110,7 @@ Ultimately, the current website security does not meet the standards expected wi
 |---|---|
 | **Date** | 23 November 2026 |
 | **Version** | 1.0.0 |
-| **Author (Cybersecurity Professional)** | **AZIAGBEDO KOKOU SODJINE** |
+| **Author (Cybersecurity Professional)** | **IFEANYI JAMES CHIBUEZE** |
 | **Classification** | CONFIDENTIAL|
 | **Reference standards** | Compliant with ISO 27001:2022 and PASSI reference standard (ANSSI)|
 | **Client company** |Mediroza General Hospital|
